@@ -31,7 +31,7 @@ When a session ends with real decisions (a direction you liked, a rule you state
 
 ## The reference library
 
-Behind the short job files there is a lot of depth: 41 references, about 530 KB. The skill uses it. For anything page-sized it opens the one or two references that fit the task and reads the section it needs. A one-line question still gets a quick answer.
+Behind the short job files there is a lot of depth: 41 references, about 530 KB. The skill is told to open the one or two references that fit a page-sized task and read the section it needs. It doesn't always (see "How I use it" below). A one-line question still gets a quick answer.
 
 | Area | What's in it |
 |---|---|
@@ -46,6 +46,18 @@ Behind the short job files there is a lot of depth: 41 references, about 530 KB.
 [`references/library/README.md`](skills/design/references/library/README.md) is the index: every file, its sections, and which job file opens it.
 
 The library gives structure and states. Color, type and size come from your project, or from the subject when the project has none.
+
+## How I use it
+
+It's a bit of a jack of all trades, but it's also loaded full of design best practices. So in some ways it's a normal skill, and in a lot of ways the skill itself is a reference library: UX and design principles from dozens of sources, covering page templates, section patterns, components, color, motion, accessibility, wireframes and various other heuristics.
+
+The downside is that it doesn't always "work" beautifully as a native skill. I often ask it explicitly to go look at the reference material for the type of work we're doing, and to say which of it is useful.
+
+I forked this from my main repo's design skill, which was tightly woven into a lot of examples and branding that wouldn't carry over to you. When I cleaned it out I also tried not to require that reference material, and tested against that, but you might hit some edge cases.
+
+I'm confident there are a lot of great, verified design truths in here that really talented designers have codified, and it's a good base to adapt and make your own. It's also all about breaking the rules and applying your own taste.
+
+If you make improvements or have feedback, let me know so I can fold it in.
 
 ## Strict review, if you want it
 
