@@ -1,0 +1,9 @@
+{
+  "name": "design-skill",
+  "description": "Design help that starts from whatever you have: a page, a screenshot, an existing site, written rules, or nothing. Optional strict review with rendered evidence and an independent reviewer.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Victor Sowers"
+  },
+  "license": "Apache-2.0"
+}

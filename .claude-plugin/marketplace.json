@@ -1,0 +1,17 @@
+{
+  "name": "design-skill",
+  "metadata": {
+    "description": "A design skill for AI coding agents."
+  },
+  "owner": {
+    "name": "Victor Sowers"
+  },
+  "plugins": [
+    {
+      "name": "design-skill",
+      "source": "./",
+      "description": "Design help for web pages and product UI that starts from whatever you have.",
+      "version": "0.1.0"
+    }
+  ]
+}
