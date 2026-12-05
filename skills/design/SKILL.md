@@ -102,7 +102,7 @@ the existing pages. Look once, cheaply:
 3. the token source: `tailwind.config.*`, CSS custom properties, a tokens file;
 4. the two existing pages or components closest to the target.
 
-Read small rule files whole. for page-sized work (making, reviewing or reshaping a page or section), read a project's single
+Read small rule files whole. For page-sized work (making, reviewing or reshaping a page or section), read a project's single
 `DESIGN.md` whole, whatever its size. A polish of named faults or a quick look searches it instead.
 When the rules run across several large files, do not read those end to end and do not guess:
 search each for the element's name (hero, heading, button), for the page's route, and for the words
