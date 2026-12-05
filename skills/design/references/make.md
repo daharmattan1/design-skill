@@ -23,6 +23,13 @@ size, use that one. If an approved section or asset already covers the need, por
 rather than redrawing it. If a look is already there but nobody wrote it down, match it and say you
 inferred it.
 
+**A comp outside the site's code** (a standalone HTML file for an existing site) starts from the
+site's own values: copy its colour, type, spacing and radius tokens into one `:root` block of CSS
+variables, with the rule file's minimums beside them (tap size, contrast, radius), and use only
+those variables in the comp. Before showing it, list every colour, size, spacing and radius value
+in the comp's CSS and inline styles and check each against that block; fix or name any that is not
+there. Hand-typed values are where comps drift off a site's palette and scale.
+
 **From nothing.** Design from the subject's own world: its materials, tools, artifacts and
 vocabulary. Then read [the vendored frontend-design guide](vendor/anthropic-frontend-design/SKILL.md)
 for the visual plan (palette, type, signature, copy). That guide says to keep exploration in your

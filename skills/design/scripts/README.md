@@ -20,7 +20,9 @@ bleed), and placeholder text. Contrast and token drift are marked NOT_TESTED. Th
 reduced motion requested and a 600 ms settle, so a load animation is not caught half way;
 `--motion` and `--wait` change that. Only `http:`, `https:` and `file:` targets are accepted.
 
-Default folder: `_workspace/design_evidence/<slug>` under the current directory. It refuses to
+Default folder: `_workspace/design_evidence/<slug>` under the current directory. `--name` only sets that
+`<slug>`; with `--out` it does nothing, and files are always named `<width>.png`, so give each
+capture its own `--out` folder. It refuses to
 write into a folder, or over a file, that is a symbolic link.
 
 Needs `npm i -D playwright` then `npx playwright install chromium`, or `npm i -D playwright-core`

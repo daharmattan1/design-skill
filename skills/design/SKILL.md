@@ -25,7 +25,9 @@ skill folder.
    `node "<skill folder>/scripts/capture.mjs" <url-or-file>`, which writes 375 and 1440 wide
    screenshots and an `evidence.json` under `_workspace/` in the project (tell the user it did). If
    its browser package is not installed and the user does not want it added to the project,
-   `scripts/README.md` shows how to run it from a scratch folder. Open the images and look at them. When you cannot render, read the source and
+   `scripts/README.md` shows how to run it from a scratch folder. Open the images and look at them;
+   when the ask is about the first screens, crop the top of the full-page image rather than opening
+   all of it. When you cannot render, read the source and
    say "judged from source, not rendered". Never refuse or fail the work for lack of a screenshot,
    and never report a visual check as passed from source alone.
 3. **Answer at the size of the ask.** A one-line remark gets a quick look (below), not a report.
@@ -52,6 +54,7 @@ skill folder.
 | Asks for user flows, wireframes or site structure | `references/structure.md` | The deliverable, with error and empty states |
 | Is making a diagram, infographic or data story | `references/diagrams.md` | Meaning first, then geometry |
 | Asks whether a UI change is ready to go live | nothing more | Ship check (below) |
+| Asks to "check the references" for a piece of work | `references/library/README.md` | List the files considered and the files used, one line each, then apply what they add |
 
 Say which row you chose in one clause, then do it. If the user corrects you, switch without debate.
 Old mode names are hints, not commands: audit and critique mean review; steer, polish, harden and
@@ -68,7 +71,8 @@ every rule written for an application.
 ## Quick look
 
 For a one-line request about one thing. Read the thing itself and, when code is involved, its
-token config and one neighbouring section. Open at most one library reference, and only when it
+token config and one neighbouring section. Search the project's rule files for that element and
+the words locked, frozen and never; do not read them through. Open at most one library reference, and only when it
 would sharpen the answer: the section for that kind of element in
 `references/library/design-ui/section-patterns.md`, the hierarchy part of
 `references/library/design-ui/design-foundations.md`, or the tells in `references/checks.md`. Do
@@ -86,6 +90,8 @@ No scores, no checklists, and no questions unless you cannot tell which thing th
 
 ## The project's rules
 
+Look at the thing first (rule 2); read rules after, and only as far as the work needs.
+
 Rules are whatever the project already has, in any form: a `DESIGN.md` or style guide, a line in
 the project's agent instructions (`AGENTS.md`, `CLAUDE.md` or similar), a token config, or simply
 the existing pages. Look once, cheaply:
@@ -96,10 +102,17 @@ the existing pages. Look once, cheaply:
 3. the token source: `tailwind.config.*`, CSS custom properties, a tokens file;
 4. the two existing pages or components closest to the target.
 
-Read small rule files whole. In a large one, do not read it end to end and do not guess: search it
-for the element's name (hero, heading, button), for the page's route, and for the words locked,
-frozen, precedence and never; read those hits and the sections they sit in, then stop. Check the
-source for comments that lock copy or layout before proposing a change to either.
+Read small rule files whole. for page-sized work (making, reviewing or reshaping a page or section), read a project's single
+`DESIGN.md` whole, whatever its size. A polish of named faults or a quick look searches it instead.
+When the rules run across several large files, do not read those end to end and do not guess:
+search each for the element's name (hero, heading, button), for the page's route, and for the words
+locked, frozen, precedence and never; read those hits and the sections they sit in, then stop.
+Check the header and comments of every file your change would touch (not only the target's) for
+locked, frozen or owner-correction notes, and leave those parts alone unless the user named them.
+Every size, space or colour you propose is a value already on the project's scale; name the token,
+or say the scale has no fit. If a site's checkout is on an older branch than the one it deploys
+from (`main` or `master`), read its rule file from the deployed branch
+(`git show origin/<branch>:DESIGN.md`).
 Finding nothing is normal: carry on from rule 1 and do not ask the user to write anything first.
 Design from the subject, its content and its audience. This skill has no look of its own, and no
 font, palette or motif is banned unless the project bans it.

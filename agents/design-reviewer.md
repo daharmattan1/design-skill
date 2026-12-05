@@ -42,7 +42,8 @@ Only three things justify REVISE or FAIL:
    to catch); placeholder text shipped; a state is missing (empty, error, loading); the page does
    not hold together at 375 or 1440 wide; keyboard focus is invisible.
 2. **It contradicts the project's own written rules**, or repeats something the project recorded as
-   rejected. Cite the rule or the entry.
+   rejected. Cite the rule or the entry. A departure the request lists under "Departures the owner
+   asked for" is not a finding: the owner chose it for this page.
 3. **It does not do the job** the request says the page is for: a visitor cannot tell what this is
    or what to do next.
 
