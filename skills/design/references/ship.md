@@ -86,6 +86,7 @@ Evidence folder: <absolute path>
 Source files under review: <absolute paths>
 Project rules files: <absolute paths, or "none">
 What the page is for: <one or two sentences from the request or the project, not your opinion>
+Departures the owner asked for: <each place this page knowingly departs from a written rule, with the owner's words, or "none">
 Skill folder: <absolute path of <skill>>
 ```
 
