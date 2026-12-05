@@ -10,11 +10,15 @@ Use when the user asked for an existing thing to be changed: "make it bolder", "
 ## The loop
 
 Once you have named the pass, pick one or two references for it from "Go deeper" at the end of
-this file, and name them in the report.
+this file, and name them in the report. A fix the user spelled out exactly (a size, a heading
+style) needs none.
 
-1. **Look at the current state.** Render it at 375 and 1440 wide if you can (a screenshot, a
+1. **Look at the current state** first, before reading rule files through: if the fault is already
+   gone, nothing else needs reading. Render it at 375 and 1440 wide if you can (a screenshot, a
    browser, or the skill's capture script, see the router) and keep the images as the before. Otherwise read the
-   source and say so.
+   source and say so. If what the user named is already right (the fault is fixed, or was never
+   there), stop here: say so in two or three lines, with the value or screenshot that shows it, and
+   open no reference.
 2. **Name the pass** (direction, polish, harden or wording) and what will not change: name two or
    three things that work and must survive.
 3. **Make the changes** in the project's own tokens, classes and components. With no written
