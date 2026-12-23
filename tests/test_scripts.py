@@ -2,9 +2,11 @@
 
 Run from the repo root:  python -m unittest discover -s tests -v
 """
+import hashlib
 import importlib.util
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -408,6 +410,24 @@ class TestFinalCheckFixes(unittest.TestCase):
                               "--reviewer", "design-reviewer", "--verdict", "PASS", "--findings", fj],
                              capture_output=True, text=True, cwd=self.pd)
         self.assertEqual(out.returncode, 0, out.stderr)
+
+    def test_only_one_skill_file(self):
+        # Codex registers every SKILL.md it finds, so a bundled guide with that name turns into a
+        # second skill that skips this one.
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        found = [os.path.join(d, f) for d, _, fs in os.walk(os.path.join(root, "skills")) for f in fs
+                 if f.lower() == "skill.md"]
+        self.assertEqual(found, [os.path.join(root, "skills", "design", "SKILL.md")])
+
+    def test_vendored_files_match_the_manifest(self):
+        vendor = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                              "skills", "design", "references", "vendor")
+        with open(os.path.join(vendor, "VENDOR_MANIFEST.md"), encoding="utf-8") as f:
+            rows = re.findall(r"^\| `([^`]+)` \| `([0-9a-f]{64})` \|$", f.read(), re.M)
+        self.assertEqual(len(rows), 7)
+        for rel, digest in rows:
+            with open(os.path.join(vendor, *rel.split("/")), "rb") as f:
+                self.assertEqual(hashlib.sha256(f.read().replace(b"\r\n", b"\n")).hexdigest(), digest, rel)
 
     def test_reviewer_copies_match(self):
         root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

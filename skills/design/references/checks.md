@@ -62,8 +62,16 @@ here without the subject or the project asking for it.
 - Everything centred and at the same weight; centred hero, then three feature columns, then a
   call to action.
 - Stock photography with no connection to the subject.
+- A small label above a heading (an eyebrow), most of all in spaced-out capitals. The heading can
+  open the section by itself.
+- One word or phrase of the headline in another colour, in italics or in a different weight.
+- 01, 02, 03 on things that are not a sequence.
+- One card for everything: the same radius, the same soft grey shadow, a gradient wash behind.
+- Small facts strung together with middle dots, a monospace face for small labels, and an arrow
+  after every link.
+- Every section fading and sliding up as it enters; every card lifting on hover.
 
-The three current default looks. Each is a tell when the subject's world would have suggested
+Three whole looks that generated pages fall into. Each is a tell when the subject's world would have suggested
 something else:
 
 1. Warm cream ground, a high-contrast serif display face and one terracotta or rust accent.
@@ -82,6 +90,9 @@ something else:
 - **Reduced motion:** honour `prefers-reduced-motion`; every animation has a still or minimal
   version that keeps the meaning.
 - **Meaning not by colour alone:** pair colour with text, an icon or a pattern.
+- **Easier does not mean less.** For older or less technical readers, keep the full content at normal
+  type sizes or larger. Remove the friction: fewer steps, plain labels, visible alternatives to
+  gestures and hover.
 
 For the rest (forms, keyboard, semantics, motion, performance) see
 [the Vercel guidelines](vendor/vercel-web-interface-guidelines/AGENTS.md).

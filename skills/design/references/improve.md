@@ -33,6 +33,23 @@ a note, not a fix. If the section's story has changed (new audience or framing),
 old containers will not carry it: say that the layout needs reshaping and offer
 [make.md](make.md) rather than forcing it through this pass.
 
+## Changing something they have already seen
+
+Someone who has seen a page has decided things about it, including parts they did not mention.
+
+- **Fix what they named and keep the rest as rich as it was.** Detail, texture and data they did not
+  complain about stay. If a critique (yours, or another tool's) says to simplify, that is a
+  suggestion to raise with them. It is not their request.
+- **"Too prominent" means turn it down:** smaller or quieter, in the place it already has. It does
+  not mean delete it, or move it somewhere else without saying so.
+- **A picture, chart or illustration they liked is changed in place,** from its own source. Do not
+  redraw it from scratch, even when the change sounds structural. A fresh version loses the parts
+  they liked and never said so.
+- **After one miss on the look, stop building full versions.** Make two or three cheap directions,
+  put them side by side, and let them choose by eye.
+- **Say what went.** Anything that was on the page before and is not there now is listed in the
+  report, including text you shortened. If nothing went, say that.
+
 ## Direction
 
 For "bolder", "quieter", "simpler", "more like X". At most five changes per pass; pick the ones
@@ -103,11 +120,12 @@ Pass: polish (pricing section). Kept: card order, headline copy.
 2. "Most popular" badge: off the card's top edge by 3px → aligned
 Looked at: before and after at 375 and 1440.
 Not verified: hover states (static screenshots only).
+Removed: nothing.
 Noticed, not changed: footer links fail contrast on the dark band.
 ```
 
 Done when the pass is named, each change is listed as was → now, what you looked at to verify is
-stated, anything unverified is marked, and the work stayed inside the named thing.
+stated, anything removed or unverified is listed, and the work stayed inside the named thing.
 
 ## Go deeper
 

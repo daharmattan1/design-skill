@@ -117,7 +117,7 @@ Mobile (375px)              Desktop (1440px)
         </span>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mt-6 leading-tight">
           The headline that explains<br class="hidden sm:block"/>
-          <span class="text-blue-600">your value prop</span>
+          your value prop
         </h1>
         <p class="text-xl text-gray-600 mt-6 max-w-2xl mx-auto">
           Supporting text that elaborates on the headline. Keep it to one or two
@@ -153,8 +153,7 @@ Mobile (375px)              Desktop (1440px)
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div>
-            <span class="text-sm font-medium text-blue-600 uppercase tracking-wider">The Problem</span>
-            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mt-4">
+            <h2 class="text-3xl lg:text-4xl font-bold text-gray-900">
               Your customers struggle with [pain point]
             </h2>
             <p class="text-lg text-gray-600 mt-4 leading-relaxed">

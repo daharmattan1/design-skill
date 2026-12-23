@@ -1,11 +1,11 @@
 ---
 name: design
-description: "Visual and UX design help for web pages and product UI, starting from whatever exists: a page, a screenshot, a URL, an existing site, written design rules, or nothing at all. Use when the user wants something to look or read better ('the hero feels off', 'make this bolder', 'what is wrong with this page'), wants a page, section or component designed or redesigned, wants to be interviewed about what they want, wants their design decisions written down, asks for user flows or wireframes, or asks whether a UI change is ready to go live. Not for implementing a design that is already specified, non-visual code fixes, SEO or performance audits, print, slides or logos."
+description: "Visual and UX design help for web pages, product UI, diagrams and charts, starting from whatever exists: a page, a screenshot, a URL, an existing site, written design rules, or nothing at all. Use when the user wants something to look or read better ('the hero feels off', 'make this bolder', 'what is wrong with this page'), wants a page, section or component designed or redesigned, wants to be interviewed about what they want, wants their design decisions written down, asks for user flows, wireframes, a diagram or a chart, or asks whether a UI change is ready to go live. Not for implementing a design that is already specified, non-visual code fixes, SEO or performance audits, print, slides or logos."
 ---
 
 # Design
 
-Help with how web pages and product UI look, read and flow. Start from wherever the user is: a
+Help with how web pages, product UI, diagrams and charts look, read and flow. Start from wherever the user is: a
 page that feels wrong, an empty folder, an existing site, written rules, or no idea yet. Use what
 exists, never demand that rules be written first, and answer at the size of the request.
 
@@ -39,6 +39,9 @@ skill folder.
    the assumption in one line. An observation ("this feels off") gets a diagnosis and a proposed
    change. An instruction ("fix it", "make it bolder") gets the change made. A request to review
    gets findings, not edits. Showing two options and recommending one is not a question: keep going.
+   When someone asks for a page from nothing, its subject, audience and job are yours to propose in
+   that one line; do not stop for them. When you do ask about something on a page, quote its visible
+   text and show the spot (a crop, or the words now and as proposed). Do not name it by a design term.
 
 ## Where the user is
 
@@ -48,12 +51,12 @@ skill folder.
 | Wants a proper review ("audit this", "full review", "what's wrong with it") | `references/review.md` | Findings tied to evidence. No edits |
 | Wants an existing page made better and the source is in view ("bolder", "calmer", "polish this", "fix the labels", "long text breaks it") | `references/improve.md` | One named pass, made in the source |
 | Wants something designed where rules, tokens or a styled site exist | `references/make.md` | Design inside what exists; reuse before inventing |
-| Wants something designed from nothing | `references/make.md`, then `references/vendor/anthropic-frontend-design/SKILL.md` | Pin subject, audience and job yourself; show two shapes and recommend one; build it if a build was asked for |
+| Wants something designed from nothing | `references/make.md`, then `references/vendor/anthropic-frontend-design/frontend-design.md` | Pin subject, audience and job yourself; show two shapes and recommend one; build it if a build was asked for |
 | Does not know what they want ("interview me") | `references/interview.md` | One question at a time; something to react to by question three |
 | Wants the design rules written down, or a design system started | `references/project-rules.md` | Draft from the code; ask only what code cannot show |
 | Asks for user flows, wireframes or site structure | `references/structure.md` | The deliverable, with error and empty states |
-| Is making a diagram, infographic or data story | `references/diagrams.md` | Meaning first, then geometry |
-| Asks whether a UI change is ready to go live | nothing more | Ship check (below) |
+| Is making a diagram, chart, infographic or data story | `references/diagrams.md` | Meaning first, then geometry |
+| Asks whether a UI change is ready to go live | nothing more; for a whole new page, the 12-item quick check at the top of `references/library/design-ui/fatal_flaws.md` | Ship check (below) |
 | Asks to "check the references" for a piece of work | `references/library/README.md` | List the files considered and the files used, one line each, then apply what they add |
 
 Say which row you chose in one clause, then do it. If the user corrects you, switch without debate.
@@ -148,8 +151,10 @@ into the skill folder.
 ## Ship check and strict review
 
 Default ship check. Find what changed (with no diff to go on, take the page the user means, or the
-whole page). Render it at 375 and 1440 wide if you can. Check that nothing overflows, no
-placeholder text remains, text is readable (measure the contrast if you can; otherwise mark it
+whole page). Render it at 375 and 1440 wide if you can. For a whole page, or anything with columns
+or cards, also look at the widths between and beyond (`--widths 375,820,1024,1280,1440,1920`):
+cards and headings are often cut off at a width nobody opened. Check that nothing overflows, no picture sits on top
+of text, no placeholder text remains, text is readable (measure the contrast if you can; otherwise mark it
 inferred), links and buttons go somewhere, empty, error and loading states exist, and nothing
 contradicts the project's rules. Put the answer in the first line: **Yes**,
 **Not yet** or **Cannot tell**, then at most five blockers, each marked seen, inferred or not

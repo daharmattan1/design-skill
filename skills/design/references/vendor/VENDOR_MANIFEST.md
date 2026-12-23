@@ -11,9 +11,9 @@ every external source on how things look.
 
 | # | Source repo | Files | Pinned SHA | License | Fetched | Role scope | Local deltas |
 |---|-------------|-------|-----------|---------|---------|-----------|--------------|
-| 1 | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | `AGENTS.md`, `command.md`, `LICENSE` | `e3d624baaf29dc1fc645aff3e38f03e564d2d6b1` | MIT | 2026-08-17 | **AGENTS.md: correctness = authority** (a11y, forms, hydration, performance, animation mechanics); **aesthetic = advisory only** (its `## Design` section on shadows, radii, hue and contrast never overrides a project's rules). **command.md:** the `file:line — finding` review-output convention. Vercel-specific bits (`nuqs`, Vercel components) do not transfer. | none (verbatim) |
-| 2 | [anthropics/skills](https://github.com/anthropics/skills) `frontend-design` | `SKILL.md`, `LICENSE.txt` | `f379e5ad66e2febc1616cf8d6284666fecbe514e` | Apache-2.0 | 2026-08-17 | **aesthetic = ADVISORY only** (external "what good taste looks like": hero-as-thesis, one signature element, an anti-generic process). The project's rules win. The skill reads it when designing from nothing. Its "three current AI-default looks" are also summarised in `references/checks.md`. | none (verbatim) |
-| 3 | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | `spec.md`, `LICENSE` | `9bf8eae67128b6cc55ad9bf86665767deb4c11cd` | Apache-2.0 | 2026-08-17 | **format/structure spec**, not correctness or aesthetics: how to WRITE a DESIGN.md token contract (YAML frontmatter tokens + prose; sections Overview/Brand & Style, Colors, Typography, Layout, Elevation, Shapes, Components). An alpha spec: watch for breaking changes. | none (verbatim) |
+| 1 | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | `AGENTS.md`, `command.md`, `LICENSE` | `4ecfb9fb8d1d3b7009674869b3aaee2f904042e1` | MIT | 2026-12-23 | **AGENTS.md: correctness = authority** (a11y, forms, hydration, performance, animation mechanics); **aesthetic = advisory only** (its `## Design` section on shadows, radii, hue and contrast never overrides a project's rules). **command.md:** the `file:line — finding` review-output convention. Vercel-specific bits (`nuqs`, Vercel components) do not transfer. | none (verbatim) |
+| 2 | [anthropics/skills](https://github.com/anthropics/skills) `frontend-design` | `frontend-design.md`, `LICENSE.txt` | `41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f` | Apache-2.0 | 2026-12-23 | **aesthetic = ADVISORY only** (external "what good taste looks like": grounding a page in its subject, spending boldness in one place, and the signs of a generated page). The project's rules win. The skill reads it when designing from nothing. Its default looks and type tells are also summarised in `references/checks.md`. | text verbatim; file renamed from `SKILL.md`, because some tools register every file of that name as a separate skill |
+| 3 | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | `spec.md`, `LICENSE` | `db977b3c1d1f309269f43d5d17ae828d54bd6ae3` | Apache-2.0 | 2026-12-23 | **format/structure spec**, not correctness or aesthetics: how to WRITE a DESIGN.md token contract (YAML frontmatter tokens + prose; sections Overview/Brand & Style, Colors, Typography, Layout, Elevation, Shapes, Motion, Voice, Components). An alpha spec: watch for breaking changes. | none (verbatim) |
 
 
 ## Checksums (sha256 of the files as vendored)
@@ -24,12 +24,12 @@ Fetched from `raw.githubusercontent.com` at the pinned commits above. Upstream p
 
 | File | sha256 |
 |---|---|
-| `vercel-web-interface-guidelines/AGENTS.md` | `113bce3da621b21bfd7cda006a20cbbdb9f3b1aee71bfa41150d460bebd41891` |
-| `vercel-web-interface-guidelines/command.md` | `5a775e6411f790f518dbc9c1fa7c50a89e6873502d9a3530a6eb223a590bcfe8` |
+| `vercel-web-interface-guidelines/AGENTS.md` | `35411b4a2dcfa651fd33706a92cc860947364b521643107fbf3116abe3826d44` |
+| `vercel-web-interface-guidelines/command.md` | `d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234` |
 | `vercel-web-interface-guidelines/LICENSE` | `6cd1609c9c12233507cdd2ce0d32e9a721e3c27494951be06b90090deeeb7af2` |
-| `anthropic-frontend-design/SKILL.md` | `1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd` |
+| `anthropic-frontend-design/frontend-design.md` | `d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3` |
 | `anthropic-frontend-design/LICENSE.txt` | `0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594` |
-| `google-design-md/spec.md` | `8f297a7bd38cf08bde06c96f5eea2ebfcd9930a8bc1dfe964f8e8dec894e691a` |
+| `google-design-md/spec.md` | `8cb9671805be22b27ab12e4613312682716115fd40d6b17b5152dc11e9c99f7a` |
 | `google-design-md/LICENSE` | `1bdd03995456d191707e379eb06ceac20cf30d520bec90c97c2b6d220906c66e` |
 
 _Maintainer note: re-checking these against upstream each quarter is a job for a person, not for an

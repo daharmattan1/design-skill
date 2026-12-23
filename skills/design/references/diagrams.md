@@ -1,12 +1,12 @@
 ---
-description: Diagrams, flowcharts, funnels, infographics, data stories and interactive canvases, where meaning depends on how the parts relate.
+description: Diagrams, flowcharts, funnels, charts, infographics, data stories and interactive canvases, where meaning depends on how the parts relate.
 ---
 <!-- The diagram grammar adapts ideas from the flowchart skill in timscheuerai/linkedin-funnel (https://github.com/timscheuerai/linkedin-funnel), MIT. No code taken. See NOTICE.md. -->
 
 # Diagrams
 
 Use for any visual whose meaning depends on relationships between parts: system diagrams,
-flowcharts, funnels, infographics, data stories, interactive canvases. Not for a single photo, a
+flowcharts, funnels, charts, infographics, data stories, interactive canvases. Not for a single photo, a
 decorative texture or a card with one message.
 
 The look comes from the project's rules and tokens if it has them; otherwise from the subject.
@@ -70,7 +70,21 @@ Run it on the rendered output when you can render, not only on the source:
 
 Mark anything you could not render as "not checked".
 
-## 4. On a phone
+## 4. Charts
+
+- **The finding is the title,** in words someone would say out loud. The topic goes in the axis
+  labels.
+- **The chart gets the room.** It is the biggest thing on its screen. Keep what sits under it to one
+  short line (the count, such as "N = 460", or nothing).
+- **Sources, dates, base and caveats are said once,** in a methods note or behind a toggle, linked
+  from the chart. A paragraph of them under every chart buries the chart. If a caveat changes how
+  the finding should be read, it belongs in the title or on the chart.
+- **Each series can be told apart.** Many lines in shades of one colour cannot. Give each its own
+  colour and a label at the end of the line, or grey out all but the ones the finding is about.
+- **A percentage shows its base.** "40%" of ten people and of ten thousand are different claims.
+- **Say what is missing.** A gap in the data is a gap in the line, not a zero.
+
+## 5. On a phone
 
 Design the phone version separately. A wide radial or graph may become a staged sequence, a
 stacked list or a step-by-step reveal. It may not become an unreadable miniature, and no meaning may
@@ -78,7 +92,7 @@ depend on hover, tiny text or sideways scrolling. Reduced motion must still show
 meaning; motion may reveal meaning, never carry it alone. Meaning carried by colour also needs a
 label, shape or position.
 
-## 5. Handing off to a renderer
+## 6. Handing off to a renderer
 
 Choose the medium after the contract. Code (HTML, SVG, canvas) suits exact labels, real
 connections, responsive layouts and interaction. An image generator suits atmosphere and

@@ -35,11 +35,11 @@ rather than restyling everything.
 
 ## Current AI-Default Looks
 
-_Source: [Anthropic frontend-design](../../vendor/anthropic-frontend-design/SKILL.md) (Apache-2.0).
+_Source: [Anthropic frontend-design](../../vendor/anthropic-frontend-design/frontend-design.md) (Apache-2.0).
 These are specific current defaults. What makes them slop is that they appear **regardless of
 subject**._
 
-Machine-made design currently clusters around three looks. When a design lands on one of these
+Machine-made design currently clusters around a few looks. When a design lands on one of these
 **without the subject, the user or the project calling for it**, it is a default, not a choice:
 revisit the axes nobody decided.
 
@@ -48,15 +48,20 @@ revisit the axes nobody decided.
 2. **Near-black + one acid accent**: a near-black background with a single bright acid-green or
    vermilion accent.
 3. **Broadsheet**: hairline rules, zero border-radius, dense newspaper-like columns.
+4. **The card kit**: everything cut into identical rounded cards, one radius whatever the hierarchy,
+   the same soft grey shadow under each, gradient washes as decoration.
+5. **Template chrome**, the same on every subject: a spaced-out capitals label above each heading,
+   facts joined by middle dots, labels built as a word, a dash and a fragment, a tinted near-black
+   standing in for black, monospace for small data labels, an arrow after link and button text.
 
-All three are legitimate when asked for or when the subject suggests them. The tell is when they
+All of them are legitimate when asked for or when the subject suggests them. The tell is when they
 appear on a subject whose world would have suggested something else.
 
 ---
 
 ## Quick 30-Second Scan
 
-Eleven red flags from Impeccable's taxonomy. Each is worth a look; each becomes a finding only
+Eleven red flags from Impeccable's taxonomy, then three about type. Each is worth a look; each becomes a finding only
 when nothing in the subject or the project explains it.
 
 | # | Red Flag | Why it often reads as a default |
@@ -72,6 +77,14 @@ when nothing in the subject or the project explains it.
 | 9 | **A stock sans (Inter, Roboto, Arial, system-ui) as the only typeface**, on a project with no type rules of its own | The most common web fonts; chosen by default far more often than on purpose. If the project already uses one, it is the project's choice: keep it. |
 | 10 | **Fully saturated colours** (pure red, blue, green) | Harsh and unrefined; suggests no colour system. |
 | 11 | **Everything centered, everything equal** | No hierarchy, no flow, no visual story. |
+
+Three more from Anthropic's guide, which calls them the commonest tells in the type itself:
+
+| # | Red Flag | Why it often reads as a default |
+|---|----------|-------------|
+| 12 | **A small label above every heading**, often in spaced-out capitals | It names the section the heading is about to name. |
+| 13 | **One headline word picked out** in colour, italics or weight | The same trick on every page, whatever the headline says. |
+| 14 | **All-capitals labels** throughout | Shouts the least important words on the page. |
 
 **Result:** any hit with no reason behind it is worth fixing; name it with the element and value.
 
@@ -147,6 +160,7 @@ For OKLCH-based colour theory, see [color-theory.md](color-theory.md).
 | 300ms ease-in-out on every element | Duration and easing matched to element type and importance |
 | Parallax for decoration only | Parallax that reveals information or tells a visual story |
 | Hover scale on every clickable element | Selective hover feedback: underline, colour shift, or icon motion |
+| Every section fades and slides up on scroll | One orchestrated moment, or motion only where it answers an action |
 | No reduced-motion support | Full `motion-safe:` / `motion-reduce:` alternative |
 
 For timing, see [animation-patterns.md](animation-patterns.md).
@@ -184,28 +198,34 @@ look. With a project of its own, the project's fonts, colours and layout rules r
 choice here.
 
 ```html
-<section class="py-24 bg-stone-950">
-  <div class="container mx-auto px-4">
-    <div class="max-w-2xl">
-      <p class="text-amber-400 font-mono text-sm tracking-widest uppercase">
-        Open Tuesday to Saturday
-      </p>
-      <h1 class="text-6xl lg:text-8xl font-serif font-light text-white mt-4 leading-none">
-        Bikes fixed <em class="text-amber-300 not-italic">properly</em>
+<section class="bg-lime-50">
+  <div class="mx-auto max-w-6xl px-4 py-16 lg:grid lg:grid-cols-[3fr_2fr] lg:gap-16">
+    <div>
+      <h1 class="text-5xl lg:text-7xl font-bold text-green-950 leading-none">
+        Bring it in by ten. Ride it home tonight.
       </h1>
-      <p class="text-stone-300 text-xl mt-8 leading-relaxed max-w-lg">
-        Repairs, wheel builds and fittings, done by two mechanics who will tell you what
-        actually needs replacing.
+      <p class="mt-8 max-w-lg text-xl leading-relaxed text-green-950">
+        Punctures, brakes and gears are done the same day. Two mechanics, and they will tell you
+        what does not need replacing.
       </p>
     </div>
+    <table class="mt-12 w-full text-left text-lg text-green-950 lg:mt-0">
+      <caption class="pb-4 text-left font-bold">What it costs</caption>
+      <tbody>
+        <tr class="border-t border-green-950"><th scope="row" class="py-3 font-normal">Puncture</th><td class="text-right">&pound;14</td></tr>
+        <tr class="border-t border-green-950"><th scope="row" class="py-3 font-normal">Brake service</th><td class="text-right">&pound;32</td></tr>
+        <tr class="border-t border-green-950"><th scope="row" class="py-3 font-normal">Wheel trued</th><td class="text-right">&pound;22</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 ```
 
-**What changed:** colour (one warm accent drawn from the subject instead of a stock gradient),
-layout (left-anchored with a reading path instead of centered), typography (a serif display and
-mono detail chosen for a workshop feel, instead of the default sans), metrics removed (proof
-belongs where it can be specific), and copy that says something only this business could say.
+**What changed:** the headline is a promise only this shop could make. The price list is the main
+object, because the price is what someone with a broken bike came to find out. The headline and the
+list share the row, so there is something to look at besides text. There is no label above the
+heading, no word picked out in colour, and no row of made-up numbers. The prices are invented here;
+on a real page they come from the shop.
 
 ---
 
@@ -215,7 +235,7 @@ belongs where it can be specific), and copy that says something only this busine
 
 1. Look at the page rendered at 1440 and 375 wide (screenshots if you can get them; otherwise
    work from source and say so).
-2. Run the 11 red flags above.
+2. Run the 14 red flags above.
 3. Ask: "Would I know who made this? Could it be anyone?"
 
 ### If Red Flags Are Found

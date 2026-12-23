@@ -2,6 +2,22 @@
 
 A design skill for AI coding agents. Show it a page, ask it to interview you, or ask it to design something from scratch. It works from whatever you already have, and it doesn't need you to have anything.
 
+## One real page
+
+This is the weekend page of [Bmore Families](https://bmorefamilies.com/events/this-weekend), a family events site I run. The skill was asked: "the events list feels busy on a crowded weekend, what's wrong with it?"
+
+| 8 December | 23 December |
+|---|---|
+| <img src="examples/images/weekend-before.png" width="420" alt="Three columns of event cards, each with a two-line title, a summary and three to five coloured labels"> | <img src="examples/images/weekend-after.png" width="420" alt="Two columns of short rows, each with a title, one type label, the time, the place and the price"> |
+
+It measured the page before answering:
+
+- The weekend picks weren't the problem. A block below them, "Also open this weekend", had 144 full cards and took up 72% of the page on desktop and 77% on a phone. It said to trim that block or turn it into short rows.
+- Cards carried up to five labels each, and some of them ("Commercial", "Open to All") mean nothing to a parent. It said to keep the price and one type.
+- On a phone, the first event only showed up after a full screen of navigation.
+
+The page was rebuilt four days later, with its own brief and its own review, so this isn't proof that the skill did it. The [full answer is here](examples/weekend-page-review.md), including what it said it couldn't check.
+
 ## What you can ask it
 
 - **"Here's a page."** A file, a URL or a screenshot, plus whatever is bugging you. For a one-line remark ("the hero feels off") you get a short answer: the likely causes, each pointing at something specific, and the first change it would make. Ask for a full review and you get one.
@@ -10,7 +26,7 @@ A design skill for AI coding agents. Show it a page, ask it to interview you, or
 - **"Make this better."** Bolder, calmer, tidier, sturdier, clearer wording. It does one kind of pass at a time and shows you what changed.
 - **"Is this ready to ship?"** Yes, not yet, or can't tell, in the first line, then the blockers.
 
-It also does user flows and wireframes, and diagrams.
+It also does user flows, wireframes, diagrams and charts.
 
 If your project already has design rules, a style guide, a theme config or just an existing site, it uses them, and they win over anything in the skill. If you have none of that, it doesn't stop and it doesn't ask you to write any.
 
@@ -24,6 +40,14 @@ Four rules do most of the work:
 4. **It acts unless asking is cheaper than guessing wrong.** If you say "this feels off" it tells you why. If you say "fix it" it fixes it. If you ask for a review it doesn't touch anything.
 
 It has no look of its own. No fonts or palettes are banned unless your project bans them.
+
+Some of its instructions came from designs I sent back:
+
+- When someone asks for one change, keep the rest as rich as it was, and list anything removed.
+- "Too prominent" means turn it down. It doesn't mean delete it.
+- After one miss on the look, stop building full versions and show two or three cheap ones side by side.
+- Check a whole page at the widths between phone and desktop too, because that's where cards get cut off.
+- Don't show a rough data check as if it were the page.
 
 ## Keeping what you decide
 
@@ -70,7 +94,17 @@ Off by default. Turn it on by asking ("do a strict review") or by putting `Desig
 
 ## Install
 
-It's plain markdown plus three small scripts, so anything that can read a file can use it: Claude Code, Codex, Gemini CLI, Cursor, or an agent you built yourself. Clone the repo, then:
+It's plain markdown plus three small scripts, so anything that can read a file can use it: Claude Code, Codex, Gemini CLI, Cursor, or an agent you built yourself. The quickest way, if you have Node, is the [skills](https://github.com/vercel-labs/skills) installer, which asks which agent to install it for:
+
+```bash
+npx skills add daharmattan1/design-skill
+```
+
+Or clone it and pick one of the routes below:
+
+```bash
+git clone https://github.com/daharmattan1/design-skill
+```
 
 **Any agent.** Put the `skills/design/` folder somewhere the agent can read (it carries everything, the reviewer's instructions and the licence included), and add one line to your project's agent instructions (`AGENTS.md`, `CLAUDE.md`, whatever yours reads):
 
@@ -123,7 +157,7 @@ skills/design/
     interview.md        find out what you want
     project-rules.md    use your rules, write them down, add decisions
     structure.md        flows, wireframes, site structure
-    diagrams.md         diagrams and data stories
+    diagrams.md         diagrams, charts and data stories
     checks.md           states and edge cases, wording, machine-made tells
     ship.md             strict review
     design-reviewer.md  instructions for the second agent in strict review
@@ -136,7 +170,8 @@ skills/design/
   templates/DESIGN.md   a blank rules file
   scripts/              screenshot capture, and the two record scripts for strict review
 agents/design-reviewer.md   the same reviewer instructions, packaged as a Claude Code agent
-examples/               one project's rejections list, reference translations and page grammar
+examples/               a full review of a real page, one project's rejections list, reference
+                        translations and page grammar
 tests/                  tests for the scripts
 ```
 

@@ -18,14 +18,8 @@ Classic, high-converting hero with centered text and dual CTAs.
 ```html
 <section class="py-24 lg:py-32">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <!-- Optional eyebrow -->
-    <span class="inline-block px-4 py-1.5 bg-primary-50 text-primary-700 rounded-full text-sm font-medium">
-      New: Feature announcement
-    </span>
-
-    <h1 class="text-5xl lg:text-7xl font-bold text-gray-900 mt-6 leading-tight">
-      Clear value proposition<br class="hidden lg:block" />
-      <span class="text-primary-600">with emphasis</span>
+    <h1 class="text-5xl lg:text-7xl font-bold text-gray-900 leading-tight">
+      Clear value proposition
     </h1>
 
     <p class="text-xl text-gray-600 mt-6 max-w-2xl mx-auto leading-relaxed">
@@ -71,10 +65,7 @@ Text on left, visual on right. Great for product screenshots.
     <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
       <!-- Text content -->
       <div>
-        <span class="text-sm font-medium text-primary-600 uppercase tracking-wider">
-          Category
-        </span>
-        <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">
+        <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight">
           Headline that speaks to the reader
         </h1>
         <p class="text-lg text-gray-600 mt-6 leading-relaxed">
@@ -444,10 +435,7 @@ Image + text alternating sides.
     <!-- Feature 1: Image right -->
     <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
       <div>
-        <span class="text-sm font-medium text-primary-600 uppercase tracking-wider">
-          Feature category
-        </span>
-        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mt-4">
+        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900">
           Feature headline that explains the benefit
         </h2>
         <p class="text-lg text-gray-600 mt-4 leading-relaxed">
@@ -468,10 +456,7 @@ Image + text alternating sides.
     <!-- Feature 2: Image left (reversed) -->
     <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center mt-24">
       <div class="lg:order-2">
-        <span class="text-sm font-medium text-primary-600 uppercase tracking-wider">
-          Feature category
-        </span>
-        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mt-4">
+        <h2 class="text-3xl lg:text-4xl font-bold text-gray-900">
           Another feature with a clear benefit
         </h2>
         <p class="text-lg text-gray-600 mt-4 leading-relaxed">

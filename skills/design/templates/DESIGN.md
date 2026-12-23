@@ -3,7 +3,7 @@ version: alpha
 name: "<Project name>"
 description: "<One line: what it is, who it is for, what it should feel like>"
 colors:
-  accent: "<#hex>"
+  primary: "<#hex>"
   surface: "<#hex>"
   text: "<#hex>"
 typography:
@@ -18,6 +18,10 @@ rounded:
 spacing:
   group: "<24px>"
   section: "<64px>"
+motion:                      # delete if nothing moves
+  state-change:
+    duration: "<100ms>"
+    timingFunction: "<ease-out>"
 ---
 
 # <Project name> design rules
@@ -44,7 +48,7 @@ What it must never be mistaken for.>
 
 | Role | Token | Value | Use | Status |
 |---|---|---|---|---|
-| Accent | `<token>` | `<#hex>` | <where it is used, and how sparingly> | <in use / decided YYYY-MM-DD> |
+| Primary | `<token>` | `<#hex>` | <where it is used, and how sparingly> | <in use / decided YYYY-MM-DD> |
 | Surface | `<token>` | `<#hex>` | <the main ground> | |
 | Text | `<token>` | `<#hex>` | | |
 
@@ -75,6 +79,15 @@ and the section background treatment exactly. Name anything that is not allowed.
 ## Shapes
 
 <Which corner radius goes on which kind of element.>
+
+## Motion & Micro-interaction
+
+<What moves, how fast, and what deliberately stays still. What happens under reduced motion.>
+
+## Voice & Content Strategy
+
+<How the interface talks: sentence or title case, the product's own names for things and the words
+it does not use, how buttons are worded, how dates and numbers are written.>
 
 ## Components
 
