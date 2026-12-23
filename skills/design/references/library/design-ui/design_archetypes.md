@@ -71,10 +71,7 @@ Container: max-w-7xl px-4 sm:px-6 lg:px-8
 <section class="py-20 lg:py-32">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="max-w-3xl">
-      <span class="text-sm font-medium text-primary-600 uppercase tracking-wider">
-        Category or tagline
-      </span>
-      <h1 class="text-5xl lg:text-7xl font-bold text-gray-900 mt-4 leading-tight">
+      <h1 class="text-5xl lg:text-7xl font-bold text-gray-900 leading-tight">
         Clear value proposition
       </h1>
       <p class="text-xl text-gray-600 mt-6 leading-relaxed max-w-2xl">

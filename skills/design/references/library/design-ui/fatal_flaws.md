@@ -184,22 +184,22 @@ project calls for it, it is a choice. For the full detection list, use
 
 **After (one deliberate direction):** this example is for an invented subject (a neighbourhood
 pottery studio) and makes its own font and colour choices because it has no project rules to
-follow. When the project has fonts and colours of its own, use those instead of the serif, mono
-and amber here.
+follow. When the project has fonts and colours of its own, use those instead.
 
 ```html
-<section class="py-24 bg-stone-950">
-  <div class="container mx-auto px-4">
-    <div class="max-w-2xl">
-      <p class="text-amber-400 font-mono text-sm tracking-wider uppercase">
-        Since 2019
+<section class="bg-orange-100">
+  <div class="mx-auto max-w-6xl px-4 py-16 lg:grid lg:grid-cols-2 lg:items-end lg:gap-16">
+    <h1 class="text-5xl lg:text-7xl font-bold text-stone-950 leading-none">
+      Throw your first bowl this weekend
+    </h1>
+    <div class="mt-8 lg:mt-0">
+      <p class="text-xl leading-relaxed text-stone-900">
+        Six people, six wheels, two hours. Your bowl goes in Friday's kiln and is ready the week
+        after.
       </p>
-      <h1 class="text-5xl lg:text-7xl font-serif font-light text-white mt-4 leading-tight">
-        Throw your first <em class="text-amber-300">bowl</em> this weekend
-      </h1>
-      <p class="text-stone-300 text-xl mt-6 leading-relaxed">
-        Small wheel classes, open studio hours and a kiln that runs every Friday.
-      </p>
+      <a href="#" class="mt-6 inline-block bg-stone-950 px-6 py-4 text-lg font-bold text-white">
+        See this weekend's classes
+      </a>
     </div>
   </div>
 </section>

@@ -27,7 +27,7 @@ Sections: When to Use This vs the Broad Personalities · Directions · The "One 
 
 ### [AI Slop Test](design-ui/ai-slop-test.md)
 
-12 KB. Opened from: `review.md`, `checks.md`. A detection reference for design defaults nobody chose (the looks that make a page read as machine-made), with a quick scan, a full taxonomy by category and a worked before and after.
+14 KB. Opened from: `review.md`, `checks.md`. A detection reference for design defaults nobody chose (the looks that make a page read as machine-made), with a quick scan, a full taxonomy by category and a worked before and after.
 
 Sections: The Primary Question · Current AI-Default Looks · Quick 30-Second Scan · Full Taxonomy · Before/After: The Most Common Default · Practical Workflow · Related
 
@@ -51,7 +51,7 @@ Sections: Why OKLCH Over HSL/RGB · Tinted Neutrals · The 60-30-10 Colour Distr
 
 ### [Component Library](design-ui/component-library.md)
 
-47 KB. Opened from: `make.md`. A catalogue of 25+ web components in HTML and Tailwind, each with variants, accessibility notes and responsive behaviour.
+46 KB. Opened from: `make.md`. A catalogue of 25+ web components in HTML and Tailwind, each with variants, accessibility notes and responsive behaviour.
 
 Sections: Component Architecture · Form Components · Buttons · Feedback Components · Navigation Components · Overlay Components · Data Display · State Components · Accordion · Modern Components (2025-2026) · Container Query Variants · Dark Mode Variants · CSS Subgrid Patterns · Component Checklist
 
@@ -117,7 +117,7 @@ Sections: Core Principle · Text Overflow · Layout Resilience · Internationali
 
 ### [Micro-Interactions](design-ui/micro-interactions.md)
 
-19 KB. Opened from: `make.md`, `improve.md`. Micro-interaction patterns (hover, scroll reveal, loading, feedback, modal, accordion) in Tailwind and CSS, each with a reduced-motion alternative.
+18 KB. Opened from: `make.md`, `improve.md`. Micro-interaction patterns (hover, scroll reveal, loading, feedback, modal, accordion) in Tailwind and CSS, each with a reduced-motion alternative.
 
 Sections: Principles · Hover States · Scroll Animations · Loading States · Feedback Patterns · Modal & Overlay Animations · Accordion/Collapse · Tailwind Animation Utilities Reference · Custom Keyframes for Tailwind Config · Related Documents
 

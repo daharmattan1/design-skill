@@ -31,9 +31,10 @@ in the comp's CSS and inline styles and check each against that block; fix or na
 there. Hand-typed values are where comps drift off a site's palette and scale.
 
 **From nothing.** Design from the subject's own world: its materials, tools, artifacts and
-vocabulary. Then read [the vendored frontend-design guide](vendor/anthropic-frontend-design/SKILL.md)
-for the visual plan (palette, type, signature, copy). That guide says to keep exploration in your
-head; show the two shapes below anyway, because they are the cheap moment for the user to steer. Let the subject set the look. If you open the archetypes
+vocabulary. Then read [the vendored frontend-design guide](vendor/anthropic-frontend-design/frontend-design.md)
+for the visual plan (palette, type, layout, principles, copy) and its list of the looks generated
+pages fall into. That guide says to confirm the subject with the client. Here, state your proposal
+in one line and keep going; the two shapes below are the cheap moment for the user to steer. Let the subject set the look. If you open the archetypes
 or the starting points from the table at the end, borrow a section budget or a scale, never a stock
 personality.
 
@@ -74,6 +75,15 @@ old containers.
 - **One signature object per important page.** The one thing a visitor would describe to a friend.
   Spend effort there and keep the rest quiet. Working product screens (settings, forms, tables)
   do not need one: there, clarity and the project's conventions are the job.
+- **Pictures and text each get their own space.** Keep both in the normal flow of the page. A
+  decoration positioned over the layout beside some text is what ends up on top of the words at a
+  width nobody checked. Text set on an image on purpose needs a solid enough ground and a look at
+  every width.
+- **An idea is not automatically a box.** If the arrangement already shows the point, do not add a
+  labelled card that repeats it.
+- **A heading says something a visitor could repeat,** in ordinary words. "Topic: finding, and
+  finding" and a bare statistic are notes, not headings. Open a section on its heading, without a
+  small label above it, unless the label tells the reader something the heading does not.
 - **Copy and object share the work.** When an object can show the mechanism, the headline names the
   payoff and the subhead introduces the object; do not stack paragraphs that repeat what the object
   shows. Copy fits its containers: set rough lengths per slot so the design constrains the copy.
@@ -103,6 +113,14 @@ with no brand to protect, library defaults are fine.
 
 ## What to hand over
 
+**The first thing they see is designed.** A data check, a scratch render or an unstyled draft is for
+you, however clearly it is labelled. If they asked for a wireframe or a sketch, that is the design.
+Use the project's real content in anything they will judge.
+
+**Options go on the page.** When you build alternatives, put them in one file with a visible switch,
+or side by side in one picture, so the user picks by looking. A list of options in chat asks them to
+imagine it.
+
 **For a design:** the two sketches with phone notes and the recommendation; a small token plan (only
 when the project had no tokens); the one signature idea; short notes for whoever builds it (states
 to cover, what must survive on a phone).
@@ -116,7 +134,8 @@ My calls where they were silent: schedule as the dominant object, phone order
 
 Then look at it rendered if you can (the capture script in the skill's `scripts/` folder writes 375
 and 1440 wide shots; the router gives the command) and
-fix what you see. If you cannot render, say "judged from source, not rendered". Leave out the
+fix what you see. For a whole page, sweep the widths in between as well (`--widths
+375,820,1024,1280,1440,1920`). If you cannot render, say "judged from source, not rendered". Leave out the
 "from your rules" list when the project had none. Do not offer to save decisions on a first
 delivery: nothing has been accepted yet. Make the router's one-line offer when the user accepts
 the result or asks for the next page.

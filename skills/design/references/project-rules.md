@@ -71,7 +71,8 @@ rejected entries pass about forty lines, move them to `docs/design/rejected.md` 
 ## Format
 
 `../templates/DESIGN.md` follows the open `DESIGN.md` format: design tokens in YAML frontmatter,
-then short prose sections. If the owner wants strict conformance to that format, read
+then short prose sections. The format now also has motion and voice sections; delete either one when
+you have nothing real to put in it. If the owner wants strict conformance to that format, read
 `vendor/google-design-md/spec.md`. Otherwise the template is enough.
 
 ## Done when

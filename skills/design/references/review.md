@@ -34,6 +34,8 @@ lenses in scope, and name them in the report.
   against that system and the stated goal, not against your taste, and say so in the report.
 - The rendered page at 375 and 1440 wide if you can get it (a screenshot, a browser,
   or the skill's capture script, see the router). Zoom into any component a finding will name.
+- For a whole page, or one with columns or cards, the widths in between too (820, 1024, 1280, 1920).
+  Clipped cards and collided headings often show only there.
 - For works and wording, the states: trigger empty, loading and error if the page runs; read the
   code for them if it does not.
 
@@ -79,6 +81,10 @@ Then **Checks run**: every check you did, each marked **seen** (in rendered pixe
 **inferred from source**, or **not checked** with what would check it. Something you could not
 test is "not checked", never a failure. A clean lens is reported as clean, with the checks that
 show it. Zero findings is a valid result. Never invent one to look thorough.
+
+A page that renders, passes its checks and has all its text present has not been shown to look good.
+If you give a score, say it is yours; it is not the owner's approval. When a fix is to simplify or
+cut, name what the visitor would lose, so the owner can weigh it.
 
 Open the report with one line on what you judged from: rendered at which widths, or "judged from
 source, not rendered", and which rules you read (or "none: judged against the page's own system").
